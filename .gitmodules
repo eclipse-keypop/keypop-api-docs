@@ -66,3 +66,7 @@
 	path = keypop-reader-kmp-api
 	url = https://github.com/eclipse-keypop/keypop-reader-kmp-api.git
 	branch = doc
+[submodule "keypop-card-kmp-api"]
+	path = keypop-card-kmp-api
+	url = https://github.com/eclipse-keypop/keypop-card-kmp-api.git
+	branch = doc
