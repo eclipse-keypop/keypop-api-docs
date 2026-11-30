@@ -70,3 +70,7 @@
 	path = keypop-card-kmp-api
 	url = https://github.com/eclipse-keypop/keypop-card-kmp-api.git
 	branch = doc
+[submodule "keypop-genericcard-kmp-api"]
+	path = keypop-genericcard-kmp-api
+	url = https://github.com/eclipse-keypop/keypop-genericcard-kmp-api.git
+	branch = doc
