@@ -86,3 +86,7 @@
 	path = keypop-calypso-crypto-asymmetric-kmp-api
 	url = https://github.com/eclipse-keypop/keypop-calypso-crypto-asymmetric-kmp-api.git
 	branch = doc
+[submodule "keypop-storagecard-cpp-api"]
+	path = keypop-storagecard-cpp-api
+	url = https://github.com/eclipse-keypop/keypop-storagecard-cpp-api.git
+	branch = doc
