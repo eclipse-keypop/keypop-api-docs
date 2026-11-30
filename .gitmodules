@@ -82,3 +82,7 @@
 	path = keypop-calypso-crypto-symmetric-kmp-api
 	url = https://github.com/eclipse-keypop/keypop-calypso-crypto-symmetric-kmp-api.git
 	branch = doc
+[submodule "keypop-calypso-crypto-asymmetric-kmp-api"]
+	path = keypop-calypso-crypto-asymmetric-kmp-api
+	url = https://github.com/eclipse-keypop/keypop-calypso-crypto-asymmetric-kmp-api.git
+	branch = doc
