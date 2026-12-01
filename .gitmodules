@@ -90,3 +90,7 @@
 	path = keypop-storagecard-cpp-api
 	url = https://github.com/eclipse-keypop/keypop-storagecard-cpp-api.git
 	branch = doc
+[submodule "keypop-calypso-card-kmp-api"]
+	path = keypop-calypso-card-kmp-api
+	url = https://github.com/eclipse-keypop/keypop-calypso-card-kmp-api.git
+	branch = doc
