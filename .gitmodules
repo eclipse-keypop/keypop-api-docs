@@ -94,3 +94,7 @@
 	path = keypop-calypso-card-kmp-api
 	url = https://github.com/eclipse-keypop/keypop-calypso-card-kmp-api.git
 	branch = doc
+[submodule "keypop-calypso-crypto-legacysam-kmp-api"]
+	path = keypop-calypso-crypto-legacysam-kmp-api
+	url = https://github.com/eclipse-keypop/keypop-calypso-crypto-legacysam-kmp-api.git
+	branch = doc
