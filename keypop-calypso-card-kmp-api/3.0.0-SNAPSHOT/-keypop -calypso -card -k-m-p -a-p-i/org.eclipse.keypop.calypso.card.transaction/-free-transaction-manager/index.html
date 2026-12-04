@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>FreeTransactionManager</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<link href="../../../images/logo-icon.svg">
+<link href="../../../styles/keypop-logo.css" rel="Stylesheet">
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Keypop Calypso Card KMP API
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+3.0.0-SNAPSHOT        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
+                        data-filter=":/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":/commonMain"
+                                       data-filter=":/commonMain"/>
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+                <a target="_blank" rel="noopener noreferrer" class="navigation-controls--btn navigation-controls--btn_homepage" id="homepage-link"
+                   href="https://keypop.org/"></a>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Keypop Calypso Card KMP API
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="Keypop Calypso Card KMP API::org.eclipse.keypop.calypso.card.transaction/FreeTransactionManager///PointingToDeclaration//1558683979">
+  <div class="breadcrumbs"><a href="../../../index.html">Keypop Calypso Card KMP API</a><span class="delimiter">/</span><a href="../index.html">org.eclipse.keypop.calypso.card.transaction</a><span class="delimiter">/</span><span class="current">FreeTransactionManager</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Free</span><wbr></wbr><span>Transaction</span><wbr></wbr><span><span>Manager</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">FreeTransactionManager</a> : <a href="../-transaction-manager/index.html">TransactionManager</a><span class="token operator">&lt;</span><a href="index.html">FreeTransactionManager</a><span class="token operator">&gt; </span></div><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FreeTransactionManager">Normative definition -- Terminal Calypso Card API 3.0, Free Transaction Manager</a></p><span class="kdoc-tag"><h4 class="">Since</h4><p class="paragraph">3.0.0</p></span></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-821078204%2FFunctions%2F1558683979" anchor-label="asMultichannelCardTransactionManager" id="-821078204%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/index.html#-821078204%2FFunctions%2F1558683979"><span>as</span><wbr></wbr><span>Multichannel</span><wbr></wbr><span>Card</span><wbr></wbr><span>Transaction</span><wbr></wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-821078204%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/index.html#-821078204%2FFunctions%2F1558683979"><span class="token function">asMultichannelCardTransactionManager</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><span data-unresolved-link="org.eclipse.keypop.reader.transaction.spi/MultichannelCardTransactionManager///PointingToDeclaration/">MultichannelCardTransactionManager</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1810263710%2FFunctions%2F1558683979" anchor-label="getExchangedApdus" id="1810263710%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/get-exchanged-apdus.html"><span>get</span><wbr></wbr><span>Exchanged</span><wbr></wbr><span><span>Apdus</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1810263710%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/get-exchanged-apdus.html"><span class="token function">getExchangedApdus</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_getExchangedApdus">Normative definition -- Terminal Calypso Card API 3.0, Get Exchanged APDUs</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="276349374%2FFunctions%2F1558683979" anchor-label="getSecureSessionState" id="276349374%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/get-secure-session-state.html"><span>get</span><wbr></wbr><span>Secure</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="276349374%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/get-secure-session-state.html"><span class="token function">getSecureSessionState</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-secure-session-state/index.html">SecureSessionState</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_getSecureSessionState">Normative definition -- Terminal Calypso Card API 3.0, Get Secure Session State</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2074369602%2FFunctions%2F1558683979" anchor-label="prepareAppendRecord" id="2074369602%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-append-record.html"><span>prepare</span><wbr></wbr><span>Append</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2074369602%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-append-record.html"><span class="token function">prepareAppendRecord</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">recordData<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareAppendRecord">Normative definition -- Terminal Calypso Card API 3.0, Prepare Append Record</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-988434990%2FFunctions%2F1558683979" anchor-label="prepareChangePin" id="-988434990%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-change-pin.html"><span>prepare</span><wbr></wbr><span>Change</span><wbr></wbr><span><span>Pin</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-988434990%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-change-pin.html"><span class="token function">prepareChangePin</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">newPin<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareChangePin">Normative definition -- Terminal Calypso Card API 3.0, Prepare Change PIN</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1235067776%2FFunctions%2F1558683979" anchor-label="prepareCheckPinStatus" id="1235067776%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-check-pin-status.html"><span>prepare</span><wbr></wbr><span>Check</span><wbr></wbr><span>Pin</span><wbr></wbr><span><span>Status</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1235067776%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-check-pin-status.html"><span class="token function">prepareCheckPinStatus</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareCheckPinStatus">Normative definition -- Terminal Calypso Card API 3.0, Prepare Check PIN Status</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1045877424%2FFunctions%2F1558683979" anchor-label="prepareDecreaseCounter" id="-1045877424%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-decrease-counter.html"><span>prepare</span><wbr></wbr><span>Decrease</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1045877424%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-decrease-counter.html"><span class="token function">prepareDecreaseCounter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">counterNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">decValue<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareDecreaseCounter">Normative definition -- Terminal Calypso Card API 3.0, Prepare Decrease Counter</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2133354064%2FFunctions%2F1558683979" anchor-label="prepareDecreaseCounters" id="-2133354064%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-decrease-counters.html"><span>prepare</span><wbr></wbr><span>Decrease</span><wbr></wbr><span><span>Counters</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2133354064%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-decrease-counters.html"><span class="token function">prepareDecreaseCounters</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">decrementValues<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareDecreaseCounters">Normative definition -- Terminal Calypso Card API 3.0, Prepare Decrease Counters</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="915989901%2FFunctions%2F1558683979" anchor-label="prepareGenerateAsymmetricKeyPair" id="915989901%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-generate-asymmetric-key-pair.html"><span>prepare</span><wbr></wbr><span>Generate</span><wbr></wbr><span>Asymmetric</span><wbr></wbr><span>Key</span><wbr></wbr><span><span>Pair</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="915989901%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-generate-asymmetric-key-pair.html"><span class="token function">prepareGenerateAsymmetricKeyPair</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareGenerateAsymmetricKeyPair">Normative definition -- Terminal Calypso Card API 3.0, Prepare Generate Asymmetric Key Pair</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1229356389%2FFunctions%2F1558683979" anchor-label="prepareGetData" id="-1229356389%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-get-data.html"><span>prepare</span><wbr></wbr><span>Get</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1229356389%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-get-data.html"><span class="token function">prepareGetData</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tag<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-get-data-tag/index.html">GetDataTag</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareGetData">Normative definition -- Terminal Calypso Card API 3.0, Prepare Get Data</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="965020716%2FFunctions%2F1558683979" anchor-label="prepareIncreaseCounter" id="965020716%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-increase-counter.html"><span>prepare</span><wbr></wbr><span>Increase</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="965020716%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-increase-counter.html"><span class="token function">prepareIncreaseCounter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">counterNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">incValue<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareIncreaseCounter">Normative definition -- Terminal Calypso Card API 3.0, Prepare Increase Counter</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="305457748%2FFunctions%2F1558683979" anchor-label="prepareIncreaseCounters" id="305457748%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-increase-counters.html"><span>prepare</span><wbr></wbr><span>Increase</span><wbr></wbr><span><span>Counters</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="305457748%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-increase-counters.html"><span class="token function">prepareIncreaseCounters</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">incrementValues<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareIncreaseCounters">Normative definition -- Terminal Calypso Card API 3.0, Prepare Increase Counters</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2042831680%2FFunctions%2F1558683979" anchor-label="preparePutData" id="2042831680%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-put-data.html"><span>prepare</span><wbr></wbr><span>Put</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2042831680%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-put-data.html"><span class="token function">preparePutData</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tag<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-put-data-tag/index.html">PutDataTag</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_preparePutData">Normative definition -- Terminal Calypso Card API 3.0, Prepare Put Data</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1866889147%2FFunctions%2F1558683979" anchor-label="prepareReadBinary" id="-1866889147%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-read-binary.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Binary</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1866889147%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-read-binary.html"><span class="token function">prepareReadBinary</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">offset<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">nbBytesToRead<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareReadBinary">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Binary</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1643999259%2FFunctions%2F1558683979" anchor-label="prepareReadCounter" id="-1643999259%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-read-counter.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1643999259%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-read-counter.html"><span class="token function">prepareReadCounter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">nbCountersToRead<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareReadCounter">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Counter</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-566293560%2FFunctions%2F1558683979" anchor-label="prepareReadRecord" id="-566293560%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-read-record.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-566293560%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-read-record.html"><span class="token function">prepareReadRecord</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">recordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareReadRecord">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Record</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-826802817%2FFunctions%2F1558683979" anchor-label="prepareReadRecords" id="-826802817%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-read-records.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Records</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-826802817%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-read-records.html"><span class="token function">prepareReadRecords</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">fromRecordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">toRecordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">recordSize<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareReadRecords">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Records</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1868627472%2FFunctions%2F1558683979" anchor-label="prepareReadRecordsPartially" id="1868627472%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-read-records-partially.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span>Records</span><wbr></wbr><span><span>Partially</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1868627472%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-read-records-partially.html"><span class="token function">prepareReadRecordsPartially</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">fromRecordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">toRecordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">offset<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">nbBytesToRead<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareReadRecordsPartially">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Records Partially</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-277964789%2FFunctions%2F1558683979" anchor-label="prepareSearchRecords" id="-277964789%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-search-records.html"><span>prepare</span><wbr></wbr><span>Search</span><wbr></wbr><span><span>Records</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-277964789%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-search-records.html"><span class="token function">prepareSearchRecords</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">commandId<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a href="../-search-command-data/index.html">SearchCommandData</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSearchRecords">Normative definition -- Terminal Calypso Card API 3.0, Prepare Search Records</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="277774294%2FFunctions%2F1558683979" anchor-label="prepareSelectFileByControl" id="277774294%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-select-file-by-control.html"><span>prepare</span><wbr></wbr><span>Select</span><wbr></wbr><span>File</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Control</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="277774294%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-select-file-by-control.html"><span class="token function">prepareSelectFileByControl</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">selectFileControl<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-select-file-control/index.html">SelectFileControl</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSelectFileByControl">Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By Control</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-376743852%2FFunctions%2F1558683979" anchor-label="prepareSelectFileByLid" id="-376743852%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-select-file-by-lid.html"><span>prepare</span><wbr></wbr><span>Select</span><wbr></wbr><span>File</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Lid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-376743852%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-select-file-by-lid.html"><span class="token function">prepareSelectFileByLid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lid<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-short/index.html">Short</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSelectFileByLid">Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By LID</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1101462392%2FFunctions%2F1558683979" anchor-label="prepareSetCounter" id="-1101462392%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-set-counter.html"><span>prepare</span><wbr></wbr><span>Set</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1101462392%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-set-counter.html"><span class="token function">prepareSetCounter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">counterNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">newValue<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSetCounter">Normative definition -- Terminal Calypso Card API 3.0, Prepare Set Counter</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-165239644%2FFunctions%2F1558683979" anchor-label="prepareSvReadAllLogs" id="-165239644%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-sv-read-all-logs.html"><span>prepare</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Read</span><wbr></wbr><span>All</span><wbr></wbr><span><span>Logs</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-165239644%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-sv-read-all-logs.html"><span class="token function">prepareSvReadAllLogs</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSvReadAllLogs">Normative definition -- Terminal Calypso Card API 3.0, Prepare SV Read All Logs</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1954965238%2FFunctions%2F1558683979" anchor-label="prepareUpdateBinary" id="1954965238%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-update-binary.html"><span>prepare</span><wbr></wbr><span>Update</span><wbr></wbr><span><span>Binary</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1954965238%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-update-binary.html"><span class="token function">prepareUpdateBinary</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">offset<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareUpdateBinary">Normative definition -- Terminal Calypso Card API 3.0, Prepare Update Binary</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="678184774%2FFunctions%2F1558683979" anchor-label="prepareUpdateRecord" id="678184774%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-update-record.html"><span>prepare</span><wbr></wbr><span>Update</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="678184774%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-update-record.html"><span class="token function">prepareUpdateRecord</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">recordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">recordData<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareUpdateRecord">Normative definition -- Terminal Calypso Card API 3.0, Prepare Update Record</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1673930469%2FFunctions%2F1558683979" anchor-label="prepareVerifyPin" id="-1673930469%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-verify-pin.html"><span>prepare</span><wbr></wbr><span>Verify</span><wbr></wbr><span><span>Pin</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1673930469%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-verify-pin.html"><span class="token function">prepareVerifyPin</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">pin<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareVerifyPin">Normative definition -- Terminal Calypso Card API 3.0, Prepare Verify PIN</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="52836496%2FFunctions%2F1558683979" anchor-label="prepareWriteBinary" id="52836496%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-write-binary.html"><span>prepare</span><wbr></wbr><span>Write</span><wbr></wbr><span><span>Binary</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="52836496%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-write-binary.html"><span class="token function">prepareWriteBinary</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">offset<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareWriteBinary">Normative definition -- Terminal Calypso Card API 3.0, Prepare Write Binary</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1223943968%2FFunctions%2F1558683979" anchor-label="prepareWriteRecord" id="-1223943968%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/prepare-write-record.html"><span>prepare</span><wbr></wbr><span>Write</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1223943968%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/prepare-write-record.html"><span class="token function">prepareWriteRecord</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">recordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">recordData<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">FreeTransactionManager</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareWriteRecord">Normative definition -- Terminal Calypso Card API 3.0, Prepare Write Record</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="635711907%2FFunctions%2F1558683979" anchor-label="processCommands" id="635711907%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-transaction-manager/index.html#635711907%2FFunctions%2F1558683979"><span>process</span><wbr></wbr><span><span>Commands</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="635711907%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="../-transaction-manager/index.html#635711907%2FFunctions%2F1558683979"><span class="token function">processCommands</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a target="_blank" rel="noopener noreferrer" class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>Copyright &copy; Calypso Networks Association. All Rights Reserved.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

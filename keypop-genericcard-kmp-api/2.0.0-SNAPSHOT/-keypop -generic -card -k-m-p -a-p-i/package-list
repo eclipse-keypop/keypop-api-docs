@@ -1,0 +1,17 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+$dokka.location:org.eclipse.keypop.genericcard////PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/index.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardApiFactory///PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-api-factory/index.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardApiFactory/createGenericCardSelectionExtension/#/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-api-factory/create-generic-card-selection-extension.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardApiFactory/createGenericCardTransactionManager/#org.eclipse.keypop.reader.CardReader#org.eclipse.keypop.reader.selection.spi.SmartCard/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-api-factory/create-generic-card-transaction-manager.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardApiProperties///PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-api-properties/index.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardApiProperties/VERSION/#/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-api-properties/-v-e-r-s-i-o-n.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardSelectionExtension///PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-selection-extension/index.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardSelectionExtension/addSuccessfulStatusWord/#kotlin.Int/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-selection-extension/add-successful-status-word.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager///PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/index.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager/getLastExecutionResponses/#/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/get-last-execution-responses.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager/lastExecutionResponse/#kotlin.Int/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/last-execution-response.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager/prepareCommand/#kotlin.ByteArray/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/prepare-command.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager/prepareCommandWithId/#kotlin.Int#kotlin.ByteArray/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/prepare-command-with-id.html
+$dokka.location:org.eclipse.keypop.genericcard/GenericCardTransactionManager/prepareCommandWithMaxDuration/#kotlin.Int#kotlin.ByteArray#kotlin.Long/PointingToDeclaration/-keypop -generic -card -k-m-p -a-p-i/org.eclipse.keypop.genericcard/-generic-card-transaction-manager/prepare-command-with-max-duration.html
+org.eclipse.keypop.genericcard
