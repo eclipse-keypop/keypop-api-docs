@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>CalypsoCard</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<link href="../../../images/logo-icon.svg">
+<link href="../../../styles/keypop-logo.css" rel="Stylesheet">
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Keypop Calypso Card KMP API
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+3.0.0-SNAPSHOT        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
+                        data-filter=":/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":/commonMain"
+                                       data-filter=":/commonMain"/>
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+                <a target="_blank" rel="noopener noreferrer" class="navigation-controls--btn navigation-controls--btn_homepage" id="homepage-link"
+                   href="https://keypop.org/"></a>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Keypop Calypso Card KMP API
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="Keypop Calypso Card KMP API::org.eclipse.keypop.calypso.card.card/CalypsoCard///PointingToDeclaration//1558683979">
+  <div class="breadcrumbs"><a href="../../../index.html">Keypop Calypso Card KMP API</a><span class="delimiter">/</span><a href="../index.html">org.eclipse.keypop.calypso.card.card</a><span class="delimiter">/</span><span class="current">CalypsoCard</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Calypso</span><wbr></wbr><span><span>Card</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">CalypsoCard</a> : <span data-unresolved-link="org.eclipse.keypop.reader.selection.spi/IsoSmartCard///PointingToDeclaration/">IsoSmartCard</span></div><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCard">Normative definition -- Terminal Calypso Card API 3.0, Calypso Card</a></p><span class="kdoc-tag"><h4 class="">Since</h4><p class="paragraph">3.0.0</p></span></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-376782464%2FProperties%2F1558683979" anchor-label="allSvDebitLogRecords" id="-376782464%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="all-sv-debit-log-records.html"><span>all</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Debit</span><wbr></wbr><span>Log</span><wbr></wbr><span><span>Records</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-376782464%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="all-sv-debit-log-records.html">allSvDebitLogRecords</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-sv-debit-log-record/index.html">SvDebitLogRecord</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_allSvDebitLogRecords">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">allSvDebitLogRecords</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1110719224%2FProperties%2F1558683979" anchor-label="allSvDebitLogRecordsRawData" id="-1110719224%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="all-sv-debit-log-records-raw-data.html"><span>all</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Debit</span><wbr></wbr><span>Log</span><wbr></wbr><span>Records</span><wbr></wbr><span>Raw</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1110719224%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="all-sv-debit-log-records-raw-data.html">allSvDebitLogRecordsRawData</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_allSvDebitLogRecordsRawData">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">allSvDebitLogRecordsRawData</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1307813127%2FProperties%2F1558683979" anchor-label="applicationSerialNumber" id="1307813127%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="application-serial-number.html"><span>application</span><wbr></wbr><span>Serial</span><wbr></wbr><span><span>Number</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1307813127%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="application-serial-number.html">applicationSerialNumber</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationSerialNumber">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">applicationSerialNumber</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1567039972%2FProperties%2F1558683979" anchor-label="applicationSubtype" id="-1567039972%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="application-subtype.html"><span>application</span><wbr></wbr><span><span>Subtype</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1567039972%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="application-subtype.html">applicationSubtype</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationSubtype">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">applicationSubtype</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="980372938%2FProperties%2F1558683979" anchor-label="applicationType" id="980372938%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="application-type.html"><span>application</span><wbr></wbr><span><span>Type</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="980372938%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="application-type.html">applicationType</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationType">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">applicationType</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-460915525%2FProperties%2F1558683979" anchor-label="caCertificate" id="-460915525%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ca-certificate.html"><span>ca</span><wbr></wbr><span><span>Certificate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-460915525%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="ca-certificate.html">caCertificate</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_caCertificate">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">caCertificate</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-533067603%2FProperties%2F1558683979" anchor-label="cardCertificate" id="-533067603%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="card-certificate.html"><span>card</span><wbr></wbr><span><span>Certificate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-533067603%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="card-certificate.html">cardCertificate</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_cardCertificate">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">cardCertificate</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="273684910%2FProperties%2F1558683979" anchor-label="cardPublicKey" id="273684910%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="card-public-key.html"><span>card</span><wbr></wbr><span>Public</span><wbr></wbr><span><span>Key</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="273684910%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="card-public-key.html">cardPublicKey</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_cardPublicKey">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">cardPublicKey</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1417719001%2FProperties%2F1558683979" anchor-label="dfName" id="1417719001%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="df-name.html"><span>df</span><wbr></wbr><span><span>Name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1417719001%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="df-name.html">dfName</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_dfName">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">dfName</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1212584678%2FProperties%2F1558683979" anchor-label="directoryHeader" id="-1212584678%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="directory-header.html"><span>directory</span><wbr></wbr><span><span>Header</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1212584678%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="directory-header.html">directoryHeader</a><span class="token operator">: </span><a href="../-directory-header/index.html">DirectoryHeader</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_directoryHeader">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">directoryHeader</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1498366627%2FProperties%2F1558683979" anchor-label="files" id="-1498366627%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="files.html"><span><span>files</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1498366627%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="files.html">files</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a><span class="token operator">&lt;</span><a href="../-elementary-file/index.html">ElementaryFile</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_files">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">files</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1841773717%2FProperties%2F1558683979" anchor-label="hceTokenExpiryLocalEpochSeconds" id="1841773717%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hce-token-expiry-local-epoch-seconds.html"><span>hce</span><wbr></wbr><span>Token</span><wbr></wbr><span>Expiry</span><wbr></wbr><span>Local</span><wbr></wbr><span>Epoch</span><wbr></wbr><span><span>Seconds</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1841773717%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="hce-token-expiry-local-epoch-seconds.html">hceTokenExpiryLocalEpochSeconds</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_hceTokenExpiryLocalEpochSeconds">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">hceTokenExpiryLocalEpochSeconds</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2064526898%2FProperties%2F1558683979" anchor-label="isActive" id="2064526898%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="index.html#2064526898%2FProperties%2F1558683979"><span>is</span><wbr></wbr><span><span>Active</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2064526898%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="index.html#2064526898%2FProperties%2F1558683979">isActive</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="6271176%2FProperties%2F1558683979" anchor-label="isBasicChannel" id="6271176%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="index.html#6271176%2FProperties%2F1558683979"><span>is</span><wbr></wbr><span>Basic</span><wbr></wbr><span><span>Channel</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="6271176%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="index.html#6271176%2FProperties%2F1558683979">isBasicChannel</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1354567113%2FProperties%2F1558683979" anchor-label="isDfInvalidated" id="-1354567113%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-df-invalidated.html"><span>is</span><wbr></wbr><span>Df</span><wbr></wbr><span><span>Invalidated</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1354567113%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-df-invalidated.html">isDfInvalidated</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isDfInvalidated">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isDfInvalidated</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="887435508%2FProperties%2F1558683979" anchor-label="isDfRatified" id="887435508%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-df-ratified.html"><span>is</span><wbr></wbr><span>Df</span><wbr></wbr><span><span>Ratified</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="887435508%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-df-ratified.html">isDfRatified</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isDfRatified">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isDfRatified</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-411229967%2FProperties%2F1558683979" anchor-label="isExtendedModeAvailable" id="-411229967%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-extended-mode-available.html"><span>is</span><wbr></wbr><span>Extended</span><wbr></wbr><span>Mode</span><wbr></wbr><span><span>Available</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-411229967%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-extended-mode-available.html">isExtendedModeAvailable</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isExtendedModeAvailable">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isExtendedModeAvailable</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-605292876%2FProperties%2F1558683979" anchor-label="isHce" id="-605292876%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-hce.html"><span>is</span><wbr></wbr><span><span>Hce</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-605292876%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-hce.html">isHce</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isHce">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isHce</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2121243215%2FProperties%2F1558683979" anchor-label="isHceTokenValid" id="-2121243215%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-hce-token-valid.html"><span>is</span><wbr></wbr><span>Hce</span><wbr></wbr><span>Token</span><wbr></wbr><span><span>Valid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2121243215%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-hce-token-valid.html">isHceTokenValid</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isHceTokenValid">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isHceTokenValid</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-962170011%2FProperties%2F1558683979" anchor-label="isPinBlocked" id="-962170011%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-pin-blocked.html"><span>is</span><wbr></wbr><span>Pin</span><wbr></wbr><span><span>Blocked</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-962170011%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-pin-blocked.html">isPinBlocked</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPinBlocked">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isPinBlocked</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-938381615%2FProperties%2F1558683979" anchor-label="isPinFeatureSupported" id="-938381615%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-pin-feature-supported.html"><span>is</span><wbr></wbr><span>Pin</span><wbr></wbr><span>Feature</span><wbr></wbr><span><span>Supported</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-938381615%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-pin-feature-supported.html">isPinFeatureSupported</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPinFeatureSupported">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isPinFeatureSupported</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="511769183%2FProperties%2F1558683979" anchor-label="isPkiModeSupported" id="511769183%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-pki-mode-supported.html"><span>is</span><wbr></wbr><span>Pki</span><wbr></wbr><span>Mode</span><wbr></wbr><span><span>Supported</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="511769183%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-pki-mode-supported.html">isPkiModeSupported</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPkiModeSupported">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isPkiModeSupported</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-253798107%2FProperties%2F1558683979" anchor-label="isRatificationOnDeselectSupported" id="-253798107%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-ratification-on-deselect-supported.html"><span>is</span><wbr></wbr><span>Ratification</span><wbr></wbr><span>On</span><wbr></wbr><span>Deselect</span><wbr></wbr><span><span>Supported</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-253798107%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-ratification-on-deselect-supported.html">isRatificationOnDeselectSupported</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isRatificationOnDeselectSupported">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isRatificationOnDeselectSupported</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1323739936%2FProperties%2F1558683979" anchor-label="isRevoked" id="-1323739936%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-revoked.html"><span>is</span><wbr></wbr><span><span>Revoked</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1323739936%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-revoked.html">isRevoked</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isRevoked">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isRevoked</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-488807263%2FProperties%2F1558683979" anchor-label="isSvFeatureSupported" id="-488807263%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-sv-feature-supported.html"><span>is</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Feature</span><wbr></wbr><span><span>Supported</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-488807263%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="is-sv-feature-supported.html">isSvFeatureSupported</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isSvFeatureSupported">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">isSvFeatureSupported</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1835687876%2FProperties%2F1558683979" anchor-label="lastSvDebitLogRecord" id="1835687876%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="last-sv-debit-log-record.html"><span>last</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Debit</span><wbr></wbr><span>Log</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1835687876%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="last-sv-debit-log-record.html">lastSvDebitLogRecord</a><span class="token operator">: </span><a href="../-sv-debit-log-record/index.html">SvDebitLogRecord</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvDebitLogRecord">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">lastSvDebitLogRecord</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2104602044%2FProperties%2F1558683979" anchor-label="lastSvDebitLogRecordRawData" id="-2104602044%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="last-sv-debit-log-record-raw-data.html"><span>last</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Debit</span><wbr></wbr><span>Log</span><wbr></wbr><span>Record</span><wbr></wbr><span>Raw</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2104602044%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="last-sv-debit-log-record-raw-data.html">lastSvDebitLogRecordRawData</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvDebitLogRecordRawData">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">lastSvDebitLogRecordRawData</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="38613702%2FProperties%2F1558683979" anchor-label="lastSvTransactionNumber" id="38613702%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="last-sv-transaction-number.html"><span>last</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Transaction</span><wbr></wbr><span><span>Number</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="38613702%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="last-sv-transaction-number.html">lastSvTransactionNumber</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvTransactionNumber">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">lastSvTransactionNumber</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1772772589%2FProperties%2F1558683979" anchor-label="platform" id="-1772772589%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="platform.html"><span><span>platform</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1772772589%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="platform.html">platform</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_platform">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">platform</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1226679434%2FProperties%2F1558683979" anchor-label="powerOnData" id="1226679434%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="index.html#1226679434%2FProperties%2F1558683979"><span>power</span><wbr></wbr><span>On</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1226679434%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="index.html#1226679434%2FProperties%2F1558683979">powerOnData</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1897517579%2FProperties%2F1558683979" anchor-label="productType" id="1897517579%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="product-type.html"><span>product</span><wbr></wbr><span><span>Type</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1897517579%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="product-type.html">productType</a><span class="token operator">: </span><a href="../-calypso-card-product-type/index.html">CalypsoCardProductType</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_productType">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">productType</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-291576287%2FProperties%2F1558683979" anchor-label="remainingPinAttempts" id="-291576287%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="remaining-pin-attempts.html"><span>remaining</span><wbr></wbr><span>Pin</span><wbr></wbr><span><span>Attempts</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-291576287%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="remaining-pin-attempts.html">remainingPinAttempts</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_remainingPinAttempts">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">remainingPinAttempts</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1611682658%2FProperties%2F1558683979" anchor-label="selectApplicationResponse" id="-1611682658%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="index.html#-1611682658%2FProperties%2F1558683979"><span>select</span><wbr></wbr><span>Application</span><wbr></wbr><span><span>Response</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1611682658%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="index.html#-1611682658%2FProperties%2F1558683979">selectApplicationResponse</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="519336098%2FProperties%2F1558683979" anchor-label="sessionModification" id="519336098%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="session-modification.html"><span>session</span><wbr></wbr><span><span>Modification</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="519336098%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="session-modification.html">sessionModification</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_sessionModification">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">sessionModification</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="226165286%2FProperties%2F1558683979" anchor-label="softwareIssuer" id="226165286%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="software-issuer.html"><span>software</span><wbr></wbr><span><span>Issuer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="226165286%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="software-issuer.html">softwareIssuer</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareIssuer">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">softwareIssuer</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1396616900%2FProperties%2F1558683979" anchor-label="softwareRevision" id="1396616900%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="software-revision.html"><span>software</span><wbr></wbr><span><span>Revision</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1396616900%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="software-revision.html">softwareRevision</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareRevision">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">softwareRevision</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2143193891%2FProperties%2F1558683979" anchor-label="softwareVersion" id="2143193891%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="software-version.html"><span>software</span><wbr></wbr><span><span>Version</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2143193891%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="software-version.html">softwareVersion</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareVersion">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">softwareVersion</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1875616225%2FProperties%2F1558683979" anchor-label="startupInfoRawData" id="-1875616225%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="startup-info-raw-data.html"><span>startup</span><wbr></wbr><span>Info</span><wbr></wbr><span>Raw</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1875616225%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="startup-info-raw-data.html">startupInfoRawData</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_startupInfoRawData">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">startupInfoRawData</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-809228389%2FProperties%2F1558683979" anchor-label="svBalance" id="-809228389%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="sv-balance.html"><span>sv</span><wbr></wbr><span><span>Balance</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-809228389%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="sv-balance.html">svBalance</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svBalance">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">svBalance</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-411932696%2FProperties%2F1558683979" anchor-label="svLoadLogRecord" id="-411932696%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="sv-load-log-record.html"><span>sv</span><wbr></wbr><span>Load</span><wbr></wbr><span>Log</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-411932696%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="sv-load-log-record.html">svLoadLogRecord</a><span class="token operator">: </span><a href="../-sv-load-log-record/index.html">SvLoadLogRecord</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svLoadLogRecord">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">svLoadLogRecord</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-728262240%2FProperties%2F1558683979" anchor-label="svLoadLogRecordRawData" id="-728262240%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="sv-load-log-record-raw-data.html"><span>sv</span><wbr></wbr><span>Load</span><wbr></wbr><span>Log</span><wbr></wbr><span>Record</span><wbr></wbr><span>Raw</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-728262240%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="sv-load-log-record-raw-data.html">svLoadLogRecordRawData</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svLoadLogRecordRawData">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">svLoadLogRecordRawData</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1315289709%2FProperties%2F1558683979" anchor-label="traceabilityInformation" id="1315289709%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="traceability-information.html"><span>traceability</span><wbr></wbr><span><span>Information</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1315289709%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="traceability-information.html">traceabilityInformation</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_traceabilityInformation">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">traceabilityInformation</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1723662696%2FProperties%2F1558683979" anchor-label="transactionCounter" id="1723662696%2FProperties%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="transaction-counter.html"><span>transaction</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1723662696%2FProperties%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="transaction-counter.html">transactionCounter</a><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_transactionCounter">Normative definition -- Terminal Calypso Card API 3.0, <code class="lang-kotlin">transactionCounter</code></a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1031133061%2FFunctions%2F1558683979" anchor-label="counterValuesByLid" id="1031133061%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="counter-values-by-lid.html"><span>counter</span><wbr></wbr><span>Values</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Lid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1031133061%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="counter-values-by-lid.html"><span class="token function">counterValuesByLid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lid<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-short/index.html">Short</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesByLid">Normative definition -- Terminal Calypso Card API 3.0, Counter Values By LID</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1677549816%2FFunctions%2F1558683979" anchor-label="counterValuesBySfi" id="-1677549816%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="counter-values-by-sfi.html"><span>counter</span><wbr></wbr><span>Values</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Sfi</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1677549816%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="counter-values-by-sfi.html"><span class="token function">counterValuesBySfi</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesBySfi">Normative definition -- Terminal Calypso Card API 3.0, Counter Values By SFI</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1987322833%2FFunctions%2F1558683979" anchor-label="fileByLid" id="1987322833%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="file-by-lid.html"><span>file</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Lid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1987322833%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="file-by-lid.html"><span class="token function">fileByLid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lid<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-short/index.html">Short</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-elementary-file/index.html">ElementaryFile</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileByLid">Normative definition -- Terminal Calypso Card API 3.0, File By LID</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-953968324%2FFunctions%2F1558683979" anchor-label="fileBySfi" id="-953968324%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="file-by-sfi.html"><span>file</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Sfi</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-953968324%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="file-by-sfi.html"><span class="token function">fileBySfi</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-elementary-file/index.html">ElementaryFile</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileBySfi">Normative definition -- Terminal Calypso Card API 3.0, File By SFI</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2117021354%2FFunctions%2F1558683979" anchor-label="matchingRecordNumbers" id="-2117021354%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="matching-record-numbers.html"><span>matching</span><wbr></wbr><span>Record</span><wbr></wbr><span><span>Numbers</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2117021354%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="matching-record-numbers.html"><span class="token function">matchingRecordNumbers</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">commandId<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_matchingRecordNumbers">Normative definition -- Terminal Calypso Card API 3.0, Matching Record Numbers</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a target="_blank" rel="noopener noreferrer" class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>Copyright &copy; Calypso Networks Association. All Rights Reserved.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
