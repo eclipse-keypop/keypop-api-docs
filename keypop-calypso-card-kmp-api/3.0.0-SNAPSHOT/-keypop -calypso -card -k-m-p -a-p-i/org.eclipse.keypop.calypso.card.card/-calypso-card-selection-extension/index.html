@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>CalypsoCardSelectionExtension</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<link href="../../../images/logo-icon.svg">
+<link href="../../../styles/keypop-logo.css" rel="Stylesheet">
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Keypop Calypso Card KMP API
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+3.0.0-SNAPSHOT        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
+                        data-filter=":/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":/commonMain"
+                                       data-filter=":/commonMain"/>
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+                <a target="_blank" rel="noopener noreferrer" class="navigation-controls--btn navigation-controls--btn_homepage" id="homepage-link"
+                   href="https://keypop.org/"></a>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Keypop Calypso Card KMP API
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="Keypop Calypso Card KMP API::org.eclipse.keypop.calypso.card.card/CalypsoCardSelectionExtension///PointingToDeclaration//1558683979">
+  <div class="breadcrumbs"><a href="../../../index.html">Keypop Calypso Card KMP API</a><span class="delimiter">/</span><a href="../index.html">org.eclipse.keypop.calypso.card.card</a><span class="delimiter">/</span><span class="current">CalypsoCardSelectionExtension</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Calypso</span><wbr></wbr><span>Card</span><wbr></wbr><span>Selection</span><wbr></wbr><span><span>Extension</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">CalypsoCardSelectionExtension</a> : <span data-unresolved-link="org.eclipse.keypop.reader.selection.spi/IsoCardSelectionExtension///PointingToDeclaration/">IsoCardSelectionExtension</span></div><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardSelectionExtension">Normative definition -- Terminal Calypso Card API 3.0, Calypso Card Selection Extension</a></p><span class="kdoc-tag"><h4 class="">Since</h4><p class="paragraph">3.0.0</p></span></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-662955664%2FFunctions%2F1558683979" anchor-label="acceptInvalidatedCard" id="-662955664%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="accept-invalidated-card.html"><span>accept</span><wbr></wbr><span>Invalidated</span><wbr></wbr><span><span>Card</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-662955664%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="accept-invalidated-card.html"><span class="token function">acceptInvalidatedCard</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_acceptInvalidatedCard">Normative definition -- Terminal Calypso Card API 3.0, Accept Invalidated Card</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1976142656%2FFunctions%2F1558683979" anchor-label="prepareGetData" id="-1976142656%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-get-data.html"><span>prepare</span><wbr></wbr><span>Get</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1976142656%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-get-data.html"><span class="token function">prepareGetData</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tag<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-get-data-tag/index.html">GetDataTag</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareGetData">Normative definition -- Terminal Calypso Card API 3.0, Prepare Get Data</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="254096129%2FFunctions%2F1558683979" anchor-label="preparePreOpenSecureSession" id="254096129%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-pre-open-secure-session.html"><span>prepare</span><wbr></wbr><span>Pre</span><wbr></wbr><span>Open</span><wbr></wbr><span>Secure</span><wbr></wbr><span><span>Session</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="254096129%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-pre-open-secure-session.html"><span class="token function">preparePreOpenSecureSession</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">writeAccessLevel<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-write-access-level/index.html">WriteAccessLevel</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_preparePreOpenSecureSession">Normative definition -- Terminal Calypso Card API 3.0, Prepare Pre Open Secure Session</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1194575318%2FFunctions%2F1558683979" anchor-label="prepareReadBinary" id="-1194575318%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-read-binary.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Binary</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1194575318%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-read-binary.html"><span class="token function">prepareReadBinary</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">offset<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">nbBytesToRead<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareReadBinary">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Binary</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-64328694%2FFunctions%2F1558683979" anchor-label="prepareReadCounter" id="-64328694%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-read-counter.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Counter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-64328694%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-read-counter.html"><span class="token function">prepareReadCounter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">nbCountersToRead<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareReadCounter">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Counter</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-515336445%2FFunctions%2F1558683979" anchor-label="prepareReadRecord" id="-515336445%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-read-record.html"><span>prepare</span><wbr></wbr><span>Read</span><wbr></wbr><span><span>Record</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-515336445%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-read-record.html"><span class="token function">prepareReadRecord</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sfi<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">recordNumber<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareReadRecord">Normative definition -- Terminal Calypso Card API 3.0, Prepare Read Record</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1432598127%2FFunctions%2F1558683979" anchor-label="prepareSelectFileByControl" id="-1432598127%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-select-file-by-control.html"><span>prepare</span><wbr></wbr><span>Select</span><wbr></wbr><span>File</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Control</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1432598127%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-select-file-by-control.html"><span class="token function">prepareSelectFileByControl</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">selectFileControl<span class="token operator">: </span><a href="../../org.eclipse.keypop.calypso.card/-select-file-control/index.html">SelectFileControl</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByControl">Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By Control</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="155219001%2FFunctions%2F1558683979" anchor-label="prepareSelectFileByLid" id="155219001%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prepare-select-file-by-lid.html"><span>prepare</span><wbr></wbr><span>Select</span><wbr></wbr><span>File</span><wbr></wbr><span>By</span><wbr></wbr><span><span>Lid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="155219001%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="prepare-select-file-by-lid.html"><span class="token function">prepareSelectFileByLid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lid<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-short/index.html">Short</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CalypsoCardSelectionExtension</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByLid">Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By LID</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a target="_blank" rel="noopener noreferrer" class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>Copyright &copy; Calypso Networks Association. All Rights Reserved.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

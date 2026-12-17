@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>SymmetricCryptoCardTransactionManagerSpi</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<link href="../../../images/logo-icon.svg">
+<link href="../../../styles/keypop-logo.css" rel="Stylesheet">
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Keypop Calypso Crypto Symmetric KMP API
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+0.2.0-SNAPSHOT        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
+                        data-filter=":/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":/commonMain"
+                                       data-filter=":/commonMain"/>
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+                <a target="_blank" rel="noopener noreferrer" class="navigation-controls--btn navigation-controls--btn_homepage" id="homepage-link"
+                   href="https://keypop.org/"></a>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Keypop Calypso Crypto Symmetric KMP API
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="Keypop Calypso Crypto Symmetric KMP API::org.eclipse.keypop.calypso.crypto.symmetric.spi/SymmetricCryptoCardTransactionManagerSpi///PointingToDeclaration//1558683979">
+  <div class="breadcrumbs"><a href="../../../index.html">Keypop Calypso Crypto Symmetric KMP API</a><span class="delimiter">/</span><a href="../index.html">org.eclipse.keypop.calypso.crypto.symmetric.spi</a><span class="delimiter">/</span><span class="current">SymmetricCryptoCardTransactionManagerSpi</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Symmetric</span><wbr></wbr><span>Crypto</span><wbr></wbr><span>Card</span><wbr></wbr><span>Transaction</span><wbr></wbr><span>Manager</span><wbr></wbr><span><span>Spi</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">SymmetricCryptoCardTransactionManagerSpi</a></div><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#type_SymmetricCryptoCardTransactionManagerSpi">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Symmetric Crypto Card Transaction Manager SPI</a></p><span class="kdoc-tag"><h4 class="">Since</h4><p class="paragraph">0.2.0</p></span></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="15453820%2FFunctions%2F1558683979" anchor-label="activateEncryption" id="15453820%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="activate-encryption.html"><span>activate</span><wbr></wbr><span><span>Encryption</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="15453820%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="activate-encryption.html"><span class="token function">activateEncryption</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_activateEncryption">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Activate Encryption</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1104134545%2FFunctions%2F1558683979" anchor-label="cipherPinForModification" id="-1104134545%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="cipher-pin-for-modification.html"><span>cipher</span><wbr></wbr><span>Pin</span><wbr></wbr><span>For</span><wbr></wbr><span><span>Modification</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1104134545%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="cipher-pin-for-modification.html"><span class="token function">cipherPinForModification</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardChallenge<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">currentPin<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">newPin<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">kif<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">kvc<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_cipherPinForModification">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Cipher PIN For Modification</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1014848354%2FFunctions%2F1558683979" anchor-label="cipherPinForPresentation" id="1014848354%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="cipher-pin-for-presentation.html"><span>cipher</span><wbr></wbr><span>Pin</span><wbr></wbr><span>For</span><wbr></wbr><span><span>Presentation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1014848354%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="cipher-pin-for-presentation.html"><span class="token function">cipherPinForPresentation</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardChallenge<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">pin<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">kif<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">kvc<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_cipherPinForPresentation">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Cipher PIN For Presentation</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2042130643%2FFunctions%2F1558683979" anchor-label="computeSvCommandSecurityData" id="2042130643%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="compute-sv-command-security-data.html"><span>compute</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Command</span><wbr></wbr><span>Security</span><wbr></wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2042130643%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="compute-sv-command-security-data.html"><span class="token function">computeSvCommandSecurityData</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">svGetRequest<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">svGetResponse<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">svCommandPartialRequest<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-sv-command-security-data/index.html">SvCommandSecurityData</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_computeSvCommandSecurityData">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Compute SV Command Security Data</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1329723931%2FFunctions%2F1558683979" anchor-label="deactivateEncryption" id="1329723931%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="deactivate-encryption.html"><span>deactivate</span><wbr></wbr><span><span>Encryption</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1329723931%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="deactivate-encryption.html"><span class="token function">deactivateEncryption</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_deactivateEncryption">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Deactivate Encryption</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1580704321%2FFunctions%2F1558683979" anchor-label="finalizeTerminalSessionMac" id="-1580704321%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="finalize-terminal-session-mac.html"><span>finalize</span><wbr></wbr><span>Terminal</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>Mac</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1580704321%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="finalize-terminal-session-mac.html"><span class="token function">finalizeTerminalSessionMac</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_finalizeTerminalSessionMac">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Finalize Terminal Session MAC</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1422675028%2FFunctions%2F1558683979" anchor-label="generateCipheredCardKey" id="-1422675028%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="generate-ciphered-card-key.html"><span>generate</span><wbr></wbr><span>Ciphered</span><wbr></wbr><span>Card</span><wbr></wbr><span><span>Key</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1422675028%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="generate-ciphered-card-key.html"><span class="token function">generateCipheredCardKey</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardChallenge<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">issuerKeyKif<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">issuerKeyKvc<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">targetKeyKif<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">targetKeyKvc<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_generateCipheredCardKey">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Generate Ciphered Card Key</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1530090504%2FFunctions%2F1558683979" anchor-label="generateTerminalSessionMac" id="1530090504%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="generate-terminal-session-mac.html"><span>generate</span><wbr></wbr><span>Terminal</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>Mac</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1530090504%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="generate-terminal-session-mac.html"><span class="token function">generateTerminalSessionMac</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_generateTerminalSessionMac">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Generate Terminal Session MAC</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2111516170%2FFunctions%2F1558683979" anchor-label="initTerminalSecureSessionContext" id="-2111516170%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="init-terminal-secure-session-context.html"><span>init</span><wbr></wbr><span>Terminal</span><wbr></wbr><span>Secure</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>Context</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2111516170%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="init-terminal-secure-session-context.html"><span class="token function">initTerminalSecureSessionContext</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_initTerminalSecureSessionContext">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Init Terminal Secure Session Context</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-53308219%2FFunctions%2F1558683979" anchor-label="initTerminalSessionMac" id="-53308219%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="init-terminal-session-mac.html"><span>init</span><wbr></wbr><span>Terminal</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>Mac</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-53308219%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="init-terminal-session-mac.html"><span class="token function">initTerminalSessionMac</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">openSecureSessionDataOut<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token punctuation">, </span></span><span class="parameter ">kif<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a><span class="token punctuation">, </span></span><span class="parameter ">kvc<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte/index.html">Byte</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_initTerminalSessionMac">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Init Terminal Session MAC</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1170902299%2FFunctions%2F1558683979" anchor-label="isCardSessionMacValid" id="1170902299%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-card-session-mac-valid.html"><span>is</span><wbr></wbr><span>Card</span><wbr></wbr><span>Session</span><wbr></wbr><span>Mac</span><wbr></wbr><span><span>Valid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1170902299%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="is-card-session-mac-valid.html"><span class="token function">isCardSessionMacValid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardSessionMac<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_isCardSessionMacValid">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Is Card Session MAC Valid</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1610803004%2FFunctions%2F1558683979" anchor-label="isCardSvMacValid" id="-1610803004%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-card-sv-mac-valid.html"><span>is</span><wbr></wbr><span>Card</span><wbr></wbr><span>Sv</span><wbr></wbr><span>Mac</span><wbr></wbr><span><span>Valid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1610803004%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="is-card-sv-mac-valid.html"><span class="token function">isCardSvMacValid</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardSvMac<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_isCardSvMacValid">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Is Card SV MAC Valid</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2114530504%2FFunctions%2F1558683979" anchor-label="synchronize" id="-2114530504%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="synchronize.html"><span><span>synchronize</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2114530504%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="synchronize.html"><span class="token function">synchronize</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_synchronize">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Synchronize</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="694344080%2FFunctions%2F1558683979" anchor-label="updateTerminalSessionMac" id="694344080%2FFunctions%2F1558683979" data-filterable-set=":/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":/commonMain" data-filterable-set=":/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="update-terminal-session-mac.html"><span>update</span><wbr></wbr><span>Terminal</span><wbr></wbr><span>Session</span><wbr></wbr><span><span>Mac</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="694344080%2FFunctions%2F1558683979"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="update-terminal-session-mac.html"><span class="token function">updateTerminalSessionMac</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cardApdu<span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a target="_blank" rel="noopener noreferrer" href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><a target="_blank" rel="noopener noreferrer" href="https://docs.terminal-api.calypsonet.org/calypso-crypto-symmetric/latest-0.2/#op_SymmetricCryptoCardTransactionManagerSpi_updateTerminalSessionMac">Normative definition -- Terminal Calypso Crypto Symmetric API 0.2, Update Terminal Session MAC</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a target="_blank" rel="noopener noreferrer" class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>Copyright &copy; Calypso Networks Association. All Rights Reserved.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
